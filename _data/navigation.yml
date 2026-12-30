@@ -4,7 +4,7 @@
 main:
   - title: "About"
     url: /about/
-  - title: "Publications"
-    url: /publications/
+  - title: "Writing"
+    url: /writing/
   - title: "Teaching"
     url: /teaching/

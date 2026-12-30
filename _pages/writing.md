@@ -1,12 +1,12 @@
 ---
-title: "Publications"
-permalink: /publications/
-description: "Books, chapters, articles, talks and broadcasts by Christian Selvaratnam on church planting, mission and the mixed ecology of church, including The Craft of Church Planting."
+title: "Writing"
+permalink: /writing/
+description: "Writing and other publications by Christian Selvaratnam on church planting, mission and the mixed ecology of church, including The Craft of Church Planting."
 header:
   image: /assets/images/banner4.jpg
 ---
 
-My books and writing come from the intersection of being a practitioner and a theologian. I am currently finishing a number of titles I have been working on for a couple of years.
+This page lists my writing and other publications: books, chapters and articles, along with podcasts, broadcasts and recorded talks. It comes from the intersection of being a practitioner and a theologian. I am currently finishing a number of books I have been working on for a couple of years.
 
 <details class="accordion" name="books" markdown="1" open>
 <summary>Books</summary>
@@ -186,7 +186,7 @@ close the comment early and publish everything below it.
 
 {% endcomment %}
 
-<!-- The home page's cover row links to `/publications/#<id>`. The ids above match the
+<!-- The home page's cover row links to `/writing/#<id>`. The ids above match the
      cover file names. A closed accordion hides its entry, and browsers do not
      all open a <details> when a link points inside it, so this opens the right
      section (the shared `name` closes the others) and scrolls to the entry. -->
